@@ -1,0 +1,10 @@
+{
+  "cSpell.words": ["agentic"],
+  "typescript.preferences.includePackageJsonAutoImports": "auto",
+  "typescript.tsserver.maxTypeCheckStockSize": 1000,
+  "typescript.validate.enable": true,
+  "javascript.validate.enable": false,
+  "files.exclude": {
+    "node_modules/**/tsconfig.json": true
+  }
+}
